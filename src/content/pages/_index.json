@@ -1,0 +1,477 @@
+[
+  {
+    "slug": "404",
+    "route": "/404",
+    "title": "Page not found | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "blog-b2b-manufacturers-digital-marketing",
+    "route": "/blog-b2b-manufacturers-digital-marketing",
+    "title": "Digital Marketing for B2B Manufacturers in India: A Practical Plan | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "blog-brand-shoot-checklist",
+    "route": "/blog-brand-shoot-checklist",
+    "title": "Brand Shoot Checklist: How to Plan a Photoshoot for Your Business | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "blog-branding-vs-marketing-difference",
+    "route": "/blog-branding-vs-marketing-difference",
+    "title": "Branding vs Marketing: What's the Difference and Which Comes First? | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "blog-d2c-brand-launch-checklist-india",
+    "route": "/blog-d2c-brand-launch-checklist-india",
+    "title": "D2C Brand Launch Checklist for India: From Name to First 1,000 Orders | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "blog-education-coaching-admissions-marketing",
+    "route": "/blog-education-coaching-admissions-marketing",
+    "title": "Admissions Marketing for Coaching Institutes & Schools | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "blog-erp-for-small-business-india-guide",
+    "route": "/blog-erp-for-small-business-india-guide",
+    "title": "ERP for Small Business in India: A Plain-English Guide | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "blog-gym-fitness-studio-marketing",
+    "route": "/blog-gym-fitness-studio-marketing",
+    "title": "Gym & Fitness Studio Marketing: From Trial to Renewal | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "blog-how-clinics-get-more-patients-online",
+    "route": "/blog-how-clinics-get-more-patients-online",
+    "title": "How Clinics Get More Patients Online (Without Breaking the Rules) | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "blog-how-much-does-a-website-cost-in-india",
+    "route": "/blog-how-much-does-a-website-cost-in-india",
+    "title": "How Much Does a Website Cost in India? What You're Paying For | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "blog-how-much-does-digital-marketing-cost-in-india",
+    "route": "/blog-how-much-does-digital-marketing-cost-in-india",
+    "title": "How Much Does Digital Marketing Cost in India? (2026 Guide) | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "blog-how-to-choose-a-digital-marketing-agency",
+    "route": "/blog-how-to-choose-a-digital-marketing-agency",
+    "title": "How to Choose a Digital Marketing Agency: 12 Questions to Ask | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "blog-how-to-rank-on-google-maps-google-business-profile",
+    "route": "/blog-how-to-rank-on-google-maps-google-business-profile",
+    "title": "How to Rank on Google Maps: Google Business Profile Guide (2026) | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "blog-influencer-marketing-india-guide",
+    "route": "/blog-influencer-marketing-india-guide",
+    "title": "Influencer Marketing in India: A Practical Guide for Brands | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "blog-instagram-reels-strategy-for-business",
+    "route": "/blog-instagram-reels-strategy-for-business",
+    "title": "Instagram Reels Strategy for Business: What Actually Gets Enquiries | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "blog-local-seo-checklist",
+    "route": "/blog-local-seo-checklist",
+    "title": "Local SEO Checklist for Indian Businesses (25 Points) | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "blog-marketing-for-jewellery-brands",
+    "route": "/blog-marketing-for-jewellery-brands",
+    "title": "Marketing for Jewellery Brands: Online Strategy for Showrooms & D2C | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "blog-meta-ads-vs-google-ads-which-is-better",
+    "route": "/blog-meta-ads-vs-google-ads-which-is-better",
+    "title": "Meta Ads vs Google Ads: Which Is Better for Your Business? | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "blog-real-estate-lead-generation-guide",
+    "route": "/blog-real-estate-lead-generation-guide",
+    "title": "Real Estate Lead Generation: How Developers & Brokers Get Better Leads | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "blog-restaurant-cafe-marketing-ideas",
+    "route": "/blog-restaurant-cafe-marketing-ideas",
+    "title": "Restaurant & Caf\u00e9 Marketing Ideas That Fill Tables (2026) | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "blog-seo-for-small-business-india-beginners-guide",
+    "route": "/blog-seo-for-small-business-india-beginners-guide",
+    "title": "SEO for Small Business in India: A Beginner's Guide (2026) | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "blog-should-your-brand-start-a-podcast",
+    "route": "/blog-should-your-brand-start-a-podcast",
+    "title": "Should Your Brand Start a Podcast? Guest vs Own Show | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "blog-what-is-a-crm-and-does-my-business-need-one",
+    "route": "/blog-what-is-a-crm-and-does-my-business-need-one",
+    "title": "What Is a CRM? Does Your Business Need One? (Simple Guide for India) | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "blog-what-is-performance-marketing",
+    "route": "/blog-what-is-performance-marketing",
+    "title": "What Is Performance Marketing? Meaning, Channels & Metrics | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "blog-whatsapp-business-api-guide-india",
+    "route": "/blog-whatsapp-business-api-guide-india",
+    "title": "WhatsApp Business API in India: Pricing, Setup & Uses (2026) | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "blog",
+    "route": "/blog",
+    "title": "Digital Marketing Blog & Guides for Founders in India | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "brand-shoot-photography",
+    "route": "/brand-shoot-photography",
+    "title": "Brand Shoot & Product Photography in Mumbai | Photo + Video | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "brand-strategy",
+    "route": "/brand-strategy",
+    "title": "Brand Strategy Agency in Mumbai | Positioning & Brand Identity | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "business-dashboards",
+    "route": "/business-dashboards",
+    "title": "Business Dashboards & SOPs for Founders | One-Screen Reporting | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "crm-development",
+    "route": "/crm-development",
+    "title": "CRM Development & Setup Company in Mumbai | Custom CRM | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "digital-marketing-agency-mumbai",
+    "route": "/digital-marketing-agency-mumbai",
+    "title": "Digital Marketing Agency in Mumbai | Brand, Web, Ads, CRM | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "digital-marketing-for-automobile-dealerships",
+    "route": "/digital-marketing-for-automobile-dealerships",
+    "title": "Digital Marketing for Car & Two-Wheeler Dealerships | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "digital-marketing-for-b2b-manufacturing",
+    "route": "/digital-marketing-for-b2b-manufacturing",
+    "title": "B2B Digital Marketing for Manufacturers & Exporters in India | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "digital-marketing-for-beauty-skincare",
+    "route": "/digital-marketing-for-beauty-skincare",
+    "title": "Digital Marketing for Beauty & Skincare Brands in India | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "digital-marketing-for-cloud-kitchens-tiffin",
+    "route": "/digital-marketing-for-cloud-kitchens-tiffin",
+    "title": "Digital Marketing for Cloud Kitchens & Tiffin Services | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "digital-marketing-for-d2c-ecommerce",
+    "route": "/digital-marketing-for-d2c-ecommerce",
+    "title": "Digital Marketing Agency for D2C & E-commerce Brands in India | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "digital-marketing-for-dental-skin-clinics",
+    "route": "/digital-marketing-for-dental-skin-clinics",
+    "title": "Digital Marketing for Dental, Skin & Hair Clinics | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "digital-marketing-for-education-coaching",
+    "route": "/digital-marketing-for-education-coaching",
+    "title": "Digital Marketing for Coaching Institutes, Schools & Edtech | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "digital-marketing-for-events-weddings",
+    "route": "/digital-marketing-for-events-weddings",
+    "title": "Digital Marketing for Wedding Planners, Venues & Event Companies | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "digital-marketing-for-fashion-apparel",
+    "route": "/digital-marketing-for-fashion-apparel",
+    "title": "Digital Marketing for Fashion & Apparel Brands in India | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "digital-marketing-for-fitness-wellness",
+    "route": "/digital-marketing-for-fitness-wellness",
+    "title": "Digital Marketing for Gyms, Fitness Studios & Wellness Brands | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "digital-marketing-for-founders-personal-brands",
+    "route": "/digital-marketing-for-founders-personal-brands",
+    "title": "Personal Branding Agency for Founders & CEOs in India | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "digital-marketing-for-healthcare-clinics",
+    "route": "/digital-marketing-for-healthcare-clinics",
+    "title": "Healthcare & Clinic Digital Marketing Agency in Mumbai | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "digital-marketing-for-hospitality-travel",
+    "route": "/digital-marketing-for-hospitality-travel",
+    "title": "Digital Marketing for Hotels, Resorts & Travel Companies | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "digital-marketing-for-industrial-engineering",
+    "route": "/digital-marketing-for-industrial-engineering",
+    "title": "Digital Marketing for Industrial & Engineering Companies | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "digital-marketing-for-interiors-architecture",
+    "route": "/digital-marketing-for-interiors-architecture",
+    "title": "Digital Marketing for Interior Designers & Architects | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "digital-marketing-for-jewellery",
+    "route": "/digital-marketing-for-jewellery",
+    "title": "Digital Marketing for Jewellery Brands & Stores in India | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "digital-marketing-for-ngos-social-impact",
+    "route": "/digital-marketing-for-ngos-social-impact",
+    "title": "Digital Marketing for NGOs & Social Impact Organisations | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "digital-marketing-for-professional-services",
+    "route": "/digital-marketing-for-professional-services",
+    "title": "Digital Marketing for CA Firms, Lawyers & Consultants | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "digital-marketing-for-real-estate",
+    "route": "/digital-marketing-for-real-estate",
+    "title": "Real Estate Digital Marketing Agency in Mumbai | Leads & CRM | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "digital-marketing-for-restaurants-cafes",
+    "route": "/digital-marketing-for-restaurants-cafes",
+    "title": "Restaurant & Caf\u00e9 Marketing Agency in Mumbai | Google Maps, Reels | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "digital-marketing-for-retail-stores",
+    "route": "/digital-marketing-for-retail-stores",
+    "title": "Digital Marketing for Retail Stores & Showrooms | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "digital-marketing-for-saas-tech-startups",
+    "route": "/digital-marketing-for-saas-tech-startups",
+    "title": "Digital Marketing for SaaS & Tech Startups in India | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "digital-marketing-questions",
+    "route": "/digital-marketing-questions",
+    "title": "Digital Marketing Questions Answered: SEO, Ads, Google Maps, CRM | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "employee-portal-hrms",
+    "route": "/employee-portal-hrms",
+    "title": "Employee Portal & HRMS Development | Attendance, Leave, Tasks | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "erp-development",
+    "route": "/erp-development",
+    "title": "ERP Software Development for SMEs in India | Stock, Billing, GST | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "faq",
+    "route": "/faq",
+    "title": "Digital Marketing Agency FAQ: Pricing, Process, Timelines | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "google-business-profile",
+    "route": "/google-business-profile",
+    "title": "Google Business Profile (GMB) Optimisation Services | Rank on Maps | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "index",
+    "route": "/",
+    "title": "Digital Marketing Agency in Mumbai | Brand, Website, Ads, CRM & ERP | digiimglobal",
+    "scripts": [
+      "industries.js",
+      "home.js"
+    ]
+  },
+  {
+    "slug": "industries",
+    "route": "/industries",
+    "title": "Industries We Work With: Digital Marketing by Industry | digiimglobal",
+    "scripts": [
+      "industries.js"
+    ]
+  },
+  {
+    "slug": "influencer-marketing-pr",
+    "route": "/influencer-marketing-pr",
+    "title": "Influencer Marketing & PR Agency in Mumbai | Creators & Media | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "logo-design-branding",
+    "route": "/logo-design-branding",
+    "title": "Logo Design & Branding Agency in Mumbai | Brand Identity | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "manaswi",
+    "route": "/manaswi",
+    "title": "About Manaswi, Founder of digiimglobal | Digital Marketing Agency Mumbai",
+    "scripts": [
+      "manaswi.js"
+    ]
+  },
+  {
+    "slug": "midnight",
+    "route": "/midnight",
+    "title": "Free Brand Check: We Act as Your Customer for a Night | digiimglobal",
+    "scripts": [
+      "midnight.js"
+    ]
+  },
+  {
+    "slug": "my-road",
+    "route": "/my-road",
+    "title": "What Does My Brand Need? Free 7-Question Brand Road Map | digiimglobal",
+    "scripts": [
+      "myroad.js"
+    ]
+  },
+  {
+    "slug": "packaging-design",
+    "route": "/packaging-design",
+    "title": "Packaging Design Agency in Mumbai | Labels, Boxes & Print | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "performance-marketing",
+    "route": "/performance-marketing",
+    "title": "Performance Marketing Agency in Mumbai | Meta & Google Ads | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "plan",
+    "route": "/plan",
+    "title": "Build Your Digital Marketing Plan & Get a Proposal | digiimglobal",
+    "scripts": [
+      "plan.js"
+    ]
+  },
+  {
+    "slug": "podcast-production",
+    "route": "/podcast-production",
+    "title": "Podcast Production & Podcast Guest Booking Services in India | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "road",
+    "route": "/road",
+    "title": "How It Works: 7 Steps From Brand Idea to Business Systems | digiimglobal",
+    "scripts": [
+      "road.js"
+    ]
+  },
+  {
+    "slug": "seo-services",
+    "route": "/seo-services",
+    "title": "SEO Services in Mumbai | Local SEO & Content Marketing | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "services",
+    "route": "/services",
+    "title": "Digital Marketing Services in Mumbai: Branding, SEO, Ads, CRM, ERP | digiimglobal",
+    "scripts": [
+      "services.js"
+    ]
+  },
+  {
+    "slug": "social-media-marketing",
+    "route": "/social-media-marketing",
+    "title": "Social Media Marketing Agency in Mumbai | Instagram & Reels | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "website-development",
+    "route": "/website-development",
+    "title": "Website Design & Development Company in Mumbai | digiimglobal",
+    "scripts": []
+  },
+  {
+    "slug": "weeks",
+    "route": "/weeks",
+    "title": "Your First 12 Weeks With a Digital Marketing Agency, Week by Week | digiimglobal",
+    "scripts": [
+      "weeks.js"
+    ]
+  },
+  {
+    "slug": "whatsapp-marketing-automation",
+    "route": "/whatsapp-marketing-automation",
+    "title": "WhatsApp Business API & Marketing Automation Services | digiimglobal",
+    "scripts": []
+  }
+]
